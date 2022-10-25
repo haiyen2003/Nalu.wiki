@@ -3,3 +3,7 @@
 
 ## Get all routes
 ![image](https://user-images.githubusercontent.com/101358396/197706699-4fc26ff2-612a-4084-bd05-962f87d3fa0f.png)
+
+## Create a route
+![image](https://user-images.githubusercontent.com/101358396/197806487-b7e435d2-62fd-4205-b450-19591fb39d35.png)
+
