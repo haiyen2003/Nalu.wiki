@@ -7,3 +7,5 @@
 ## Create a route
 ![image](https://user-images.githubusercontent.com/101358396/197806487-b7e435d2-62fd-4205-b450-19591fb39d35.png)
 
+## Get route detail
+![image](https://user-images.githubusercontent.com/101358396/197807168-c2c93dea-a9a8-4bd0-8991-e5b9ce8a7c93.png)
