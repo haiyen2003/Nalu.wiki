@@ -23,3 +23,10 @@
 * A logged in user can create comment on other's people workouts
 * A logged in user can edit their own comments.
 * A logged in user can delete their comments.
+
+# Posts
+* Users can create their diary/posts or review about a workouts/or a new route discover.
+* Users can see other user's posts. 
+* Users can click on a route and see posts related to that routes.
+* User can update a post.
+* User can delete a post. 
