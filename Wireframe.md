@@ -12,3 +12,6 @@
 
 ## Create/Log new workout
 ![image](https://user-images.githubusercontent.com/101358396/197808571-ed950b63-ea95-4ee1-9097-d0ef912817f8.png)
+
+## Get workout details
+![image](https://user-images.githubusercontent.com/101358396/197809285-90cf8197-aa38-41b7-be8b-c86abfb76411.png)
