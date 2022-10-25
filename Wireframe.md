@@ -9,3 +9,6 @@
 
 ## Get route detail
 ![image](https://user-images.githubusercontent.com/101358396/197807168-c2c93dea-a9a8-4bd0-8991-e5b9ce8a7c93.png)
+
+## Create/Log new workout
+![image](https://user-images.githubusercontent.com/101358396/197808571-ed950b63-ea95-4ee1-9097-d0ef912817f8.png)
